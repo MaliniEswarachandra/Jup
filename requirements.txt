@@ -1,0 +1,5 @@
+--index-url https://pypi.apple.com/simple
+python-a3
+python-dotenv
+httpx
+#pandas
